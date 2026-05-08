@@ -11,6 +11,8 @@ Gautam, A., Singh, H., Tyagi, A., Chaudhary, K., Kumar, R., Kapoor, P., & Raghav
 *Database*, Vol. 2012, Article ID bas015.
 [https://doi.org/10.1093/database/bas015](https://doi.org/10.1093/database/bas015)
 
+This dataset can also be found on Zenodo at https://doi.org/10.5281/zenodo.20063826
+
 ---
 
 ## About the Database
